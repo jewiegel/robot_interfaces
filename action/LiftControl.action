@@ -1,0 +1,13 @@
+# Goal
+int8 target_floor
+string lift_id
+
+---
+# Result
+bool success
+string message
+
+---
+# Feedback
+string status
+int8 current_floor
